@@ -1,12 +1,12 @@
 # Central profile details. Edit here; pages reference these via {{< var ... >}}.
 name: "Jacob E Munro"
-qualifications: "BSc (Hons), MIT (bioinformatics)"
-position: "Research Officer"
+qualifications: "BSc (Hons), MIT (Bioinformatics)"
+position: "Bioinformatics Analyst"
 affiliation: "The Walter and Eliza Hall Institute (WEHI)"
 affiliation_short: "WEHI"
 bio: >-
   I am a computational genomics researcher investigating the genetic basis of
-  epilepsy and rare neurological disorders. My work focuses on identifying
+  epilepsy and other rare neurological disorders. My work focuses on identifying
   disease-causing variants through genome sequencing and developing reproducible
   bioinformatics methods and software.
 
